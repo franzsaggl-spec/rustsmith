@@ -1,0 +1,11 @@
+{
+  "name": "rustsmith",
+  "description": "Claude Code plugin for idiomatic Rust architecture, design-pattern guidance, and anti-pattern review.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Christian Sagstetter"
+  },
+  "homepage": "https://github.com/franzsaggl-spec/rustsmith",
+  "repository": "https://github.com/franzsaggl-spec/rustsmith",
+  "license": "MIT"
+}
